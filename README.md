@@ -332,9 +332,9 @@ Content-Type: application/json
 
 <div align="center">
 
-<a href="https://qm.qq.com/q/SJ0idqZKou"><img src="assets/qq-contact-soft.png" width="280" alt="QQ 联系二维码"></a>
+<a href="https://qm.qq.com/q/Tl63AoN4ku"><img src="assets/qq-contact-soft.svg" width="280" alt="WeLink 售前 QQ 3871905248 联系二维码"></a>
 
-QQ：**2824382313** · [点击添加](https://qm.qq.com/q/SJ0idqZKou)
+售前 QQ：**3871905248** · [点击添加](https://qm.qq.com/q/Tl63AoN4ku)
 
 </div>
 
