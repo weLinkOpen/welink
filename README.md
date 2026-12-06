@@ -2,7 +2,7 @@
 
 <img src="assets/logo.png" width="72" alt="WeLink">
 
-# WeLink · 微信协议 API（iPad / Mac）
+# WeLink · 微信协议 API（iPad / Mac） 
 
 **微信个人号接口与多语言 SDK：消息收发、群聊管理、朋友圈、通讯录及实时事件推送。**
 
