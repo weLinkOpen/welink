@@ -4,7 +4,7 @@
 
 # WeLink · 微信协议 API（iPad / Mac）
 
-**微信个人号接口与多语言 SDK：消息收发、群聊管理、朋友圈、通讯录及实时事件推送。**
+**微信个人号接口与多语言 SDK：消息收发、群聊管理、朋友圈、通讯录及实时事件推送，支持 AI 辅助开发。**
 
 ### 可申请试用 · 长期维护 
 
@@ -12,7 +12,7 @@
 
 85 个接口 · 16 种事件 · Python / Node.js / Go / Java 客户端
 
-<sub>微信机器人 · 微信 API · 微信 SDK · 微信协议 · 微信个人号开发 · 微信自动回复 · 微信消息推送 · 微信群管理 · 朋友圈自动化</sub>
+<sub>微信机器人 · 微信 API · 微信 SDK · 微信协议 · 微信个人号开发 · AI 辅助开发 · 微信自动回复 · 微信消息推送 · 微信群管理 · 朋友圈自动化</sub>
 
 <sub><i>WeChat personal account HTTP API — bot, automation, message webhook, contacts, group and moments, with Python / Node.js / Go / Java SDKs.</i></sub>
 
@@ -45,6 +45,7 @@
 - [四种语言的微信 SDK](#四种语言的微信-sdk)
 - [WebSocket 实时推送示例](#websocket-实时推送示例)
 - [完整接入案例](#完整接入案例)
+- [支持 AI 辅助开发](#支持-ai-辅助开发)
 - [照着学的路径](#照着学的路径)
 - [一次调用长什么样](#一次调用长什么样)
 - [可申请试用与长期维护](#可申请试用与长期维护)
@@ -242,6 +243,16 @@ wx.messageText("acc_xxx", Map.of("to", "wxid_abc", "content", "在吗"));
 HTTPS 入口使用 wss，HTTP 入口使用 ws。需要所连接网关已开放 WebSocket 接口，旧版本请先更新服务端。
 
 ---
+
+## 支持 AI 辅助开发
+
+不熟悉编程，也可以借助 **WorkBuddy、ChatGPT 等 AI 工具**描述需求，让 AI 参考本仓库的接口文档、四种语言 SDK 和可运行示例，帮助你开发消息通知、自动回复、群管理、朋友圈管理等功能。
+
+把仓库下载或导入 AI 编程工具后，可以这样描述需求：
+
+> 请先阅读 `README.md`、`docs/API.md` 和对应语言的 SDK 与示例，再用 Python 帮我实现【填写你需要的功能】。只使用文档中已有的接口，API Key 从环境变量读取，并给出安装、配置和启动步骤。
+
+需要接收消息时，可以参考[四语言 WebSocket 示例](examples/websocket/README.md)和[完整收发案例](examples/websocket-echo/README.md)。AI 负责辅助编写接入程序，微信协议能力由 WeLink 接口提供。
 
 ## 照着学的路径
 
