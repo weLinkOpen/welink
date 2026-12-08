@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
  
 <img src="assets/logo.png" width="72" alt="WeLink">
 
